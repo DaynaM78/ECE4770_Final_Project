@@ -55,6 +55,6 @@ class SecurityBot:
 
         # QUESTION 1.1 BEGINS
         # Compute the Euclidean distance between the current pose and the goal.
-        raise NotImplementedError("Complete Q1.1")
+        dist = np.linalg.norm(self.current_car_pose[:2] - self.current_goal[:2])
         # QUESTION 1.1 ENDS
         return dist <= self.waypoint_tolerance
